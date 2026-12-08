@@ -1,0 +1,1 @@
+Auca (or "goose" in Nissart) is a prototype of a Niçois-learning application for children. It features a 3D-printed shell encasing a SOYES XS 14 tiny phone, preloaded with a Tamagotchi-style language-learning game. Plan to replace the tiny phone with a custom screen and to integrate audio features as well as a charging port, buttons, and motion sensors. 
